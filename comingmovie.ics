@@ -2,19 +2,9 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//My Calendar//mxm.dk//
 BEGIN:VEVENT
-SUMMARY:《顾炎武》
-DTSTART;VALUE=DATE:20261201
-DTSTAMP:20261129T170407Z
-DESCRIPTION:主要讲述了顾炎武还乡途中，回忆平生：“誓
- 不仕清”；身陷文字狱却因书未成不敢轻生；将弟子送
- 进清朝“博学鸿儒科”考场；生命终时向少年康熙解读
- “何谓亡国，何谓亡天下”的故事。\n豆瓣链接：https://m
- ovie.douban.com/subject/37505711/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:《沙丘2》
 DTSTART;VALUE=DATE:20261204
-DTSTAMP:20261129T170407Z
+DTSTAMP:20261130T170409Z
 DESCRIPTION:《沙丘2》承接第一部剧情，讲述保罗·厄崔迪
  （提莫西·查拉梅TimothéeChalamet饰）被帕迪沙皇帝和哈克
  南人联手灭族后，在厄拉科斯星球遇到弗雷曼女战士契
@@ -26,7 +16,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《目击者约瑟芬》
 DTSTART;VALUE=DATE:20261204
-DTSTAMP:20261129T170407Z
+DTSTAMP:20261130T170409Z
 DESCRIPTION:8岁的约瑟芬在公园目睹了一场残酷的意外事件
  ，这场经历彻底改变了她的童年，恐惧与焦虑从此如影
  随形。父亲Damien（查宁·塔图姆饰）与母亲Claire（嘉玛·
@@ -39,7 +29,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《悲惨世界》
 DTSTART;VALUE=DATE:20261204
-DTSTAMP:20261129T170407Z
+DTSTAMP:20261130T170409Z
 DESCRIPTION:一块面包，服刑19年。出狱后，因受到感化，冉
  ·阿让（文森特·林顿饰）竟成为人人爱戴的市长。他本
  可以重获新生，却意外让警长沙威（塔哈·拉希姆饰）发
@@ -54,7 +44,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《蛛楼》
 DTSTART;VALUE=DATE:20261204
-DTSTAMP:20261129T170407Z
+DTSTAMP:20261130T170409Z
 DESCRIPTION:一种致命变异蜘蛛凭借极强的繁殖速度，悄然
  占领了一栋公寓大楼。它们顺着管道和缝隙渗透到每一
  层、每一户，人类最熟悉的家已然变成毒蛛的巢。随着
@@ -66,17 +56,19 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《余生有你》
 DTSTART;VALUE=DATE:20261204
-DTSTAMP:20261129T170407Z
-DESCRIPTION:沙丁饱受失恋和绝症的双重打击，加入了“怕
- 死联盟”的互助小组。而循规蹈矩的灵车司机余生，则
- 为了不断欠债的哥哥四处赚钱还账。一场意外的相遇，
- 让两人在“好好活着”这个问题上找到了新的答案。\n豆
- 瓣链接：https://movie.douban.com/subject/33384223/
+DTSTAMP:20261130T170409Z
+DESCRIPTION:天性乐观的“浓人”沙丁（黄璐饰）遇上活人
+ 微死的“淡人"余生（张子贤饰），一个遭受失恋和疾病
+ 的双重暴击，一个循规蹈矩却被人坑得四处赚钱还债。
+ 一个有钱没命花，一个没钱不知道怎么活，一段阴差阳
+ 错的欢脱之旅，让两人在“好好活着”这个问题上找到
+ 了新的答案。\n豆瓣链接：https://movie.douban.com/subject/333842
+ 23/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《编个丈夫》
 DTSTART;VALUE=DATE:20261205
-DTSTAMP:20261129T170407Z
+DTSTAMP:20261130T170409Z
 DESCRIPTION:海边小镇上的一个打渔女（奥利维娅·科尔曼饰
  ），委托篮匠大师（彼特·丁拉基饰）用柳条编了一个丈
  夫（亚历山大·斯卡斯加德饰），这段离经叛道的爱情在
@@ -86,7 +78,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《火拼》
 DTSTART;VALUE=DATE:20261205
-DTSTAMP:20261129T170407Z
+DTSTAMP:20261130T170409Z
 DESCRIPTION:香港核心商业地带油尖旺地区近日突发连环抢
  劫大案，区域内多家珠宝店遭遇悍匪团伙的洗劫！奉命
  执行任务的冲锋队Car3在组长郑志斌（方中信饰）的带领
@@ -102,7 +94,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《喜欢了你一整个青春》
 DTSTART;VALUE=DATE:20261205
-DTSTAMP:20261129T170407Z
+DTSTAMP:20261130T170409Z
 DESCRIPTION:高中联考失手的小爱被妈妈安排升读名校“一
  女中”的夜校部，但即使与日校生共享课室和书桌，成
  绩上的差距却总让小爱心存距离感，自卑感油然而生。
@@ -116,7 +108,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《请不走的门神》
 DTSTART;VALUE=DATE:20261205
-DTSTAMP:20261129T170407Z
+DTSTAMP:20261130T170409Z
 DESCRIPTION:年关将至，债主武争良（郭富城饰）上门讨要
  一笔赛鸽借款，欠债人却早已潜逃，家里只剩还在上小
  学的留守姐弟李银秀（赵轩瑩饰）、李金龙（梁宗耀饰
@@ -129,7 +121,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《西游记之真假美猴王》
 DTSTART;VALUE=DATE:20261205
-DTSTAMP:20261129T170407Z
+DTSTAMP:20261130T170409Z
 DESCRIPTION:讲述了唐僧师徒四人去西天取经途中，悟空偶
  遇五百年前同自己一起“大闹天宫”的兄弟六耳。六耳
  希望悟空为当年一战复仇，这使悟空陷入了两难的境地
@@ -139,7 +131,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《偷偷藏不住》
 DTSTART;VALUE=DATE:20261212
-DTSTAMP:20261129T170407Z
+DTSTAMP:20261130T170409Z
 DESCRIPTION:暗恋这件事，偷偷藏不住。桑稚青春里最隐秘
  的少女心事，是喜欢上哥哥桑延的大学室友段嘉许。这
  份因为年龄差距不敢言说的青涩暗恋，被小桑稚笨拙地
@@ -152,7 +144,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《灰耳朵也是勇士》
 DTSTART;VALUE=DATE:20261212
-DTSTAMP:20261129T170407Z
+DTSTAMP:20261130T170409Z
 DESCRIPTION:贪吃、胆小又不着调的小马“灰耳朵”，竟驮
  着至关重要的电台与密码本，跟着红军小分队踏上漫漫
  征途。它因偷吃玉米不慎暴露行踪、惹出大祸，也在翻
@@ -165,9 +157,20 @@ DESCRIPTION:贪吃、胆小又不着调的小马“灰耳朵”，竟驮
  https://movie.douban.com/subject/38905091/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:《园长妈妈》
+DTSTART;VALUE=DATE:20261212
+DTSTAMP:20261130T170409Z
+DESCRIPTION:电影将目光聚焦困境儿童，从“孤儿与事实无
+ 人抚养儿童”这一特殊、脆弱群体的养育问题，纪实呈
+ 现了湘西州慈爱园如何从生活照料、教育保障、心理辅
+ 导、素质拓展、就业帮扶等多方位铺就并托举这一特殊
+ 群体的成人成才之路。\n豆瓣链接：https://movie.douban.com/su
+ bject/39027305/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:《复仇者联盟5》
 DTSTART;VALUE=DATE:20261216
-DTSTAMP:20261129T170407Z
+DTSTAMP:20261130T170409Z
 DESCRIPTION:影片讲述了来自三个不同宇宙的英雄面对前所
  未有的生存威胁，跨宇宙集结再掀对决的传奇故事。\n豆
  瓣链接：https://movie.douban.com/subject/36011202/
@@ -175,7 +178,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《师生》
 DTSTART;VALUE=DATE:20261218
-DTSTAMP:20261129T170407Z
+DTSTAMP:20261130T170409Z
 DESCRIPTION:1914年，一代伟人毛泽东来到湖南第一师范学校
  求学。在这里，他遇到了影响他一生的四位老师，杨昌
  济，徐特立，袁吉六，张干。在与老师的交流学习中，
@@ -185,7 +188,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《沙丘3》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261129T170407Z
+DTSTAMP:20261130T170409Z
 DESCRIPTION:故事发生在保罗·厄崔迪掌控帝国近二十年后，
  此时的他已是一位冷酷无情的皇帝。当过去的盟友神秘
  回归，新的威胁接踵而至，反叛阴谋危机四伏…他必须
@@ -197,9 +200,18 @@ DESCRIPTION:故事发生在保罗·厄崔迪掌控帝国近二十年后，
  ：https://movie.douban.com/subject/36787273/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:《愤怒的小鸟3》
+DTSTART;VALUE=DATE:20261231
+DTSTAMP:20261130T170409Z
+DESCRIPTION:胖红与炫舞银组建家庭，并迎来三个孩子，飞
+ 镖黄、炸弹黑也欢乐回归，一起组队迎接鸟生新挑战，
+ 全新的故事与冒险就此开启……\n豆瓣链接：https://movie.d
+ ouban.com/subject/35060143/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:《活久久》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261129T170407Z
+DTSTAMP:20261130T170409Z
 DESCRIPTION:改编自感动全网的“霍九九”真实故事：乐观
  开朗的律所女孩许倩（张艺凡饰）与逗趣幽默的广告公
  司经理乔一泽（陈立农饰）在网络因共同爱好结识并陷
@@ -214,7 +226,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《狼牙行动》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261129T170407Z
+DTSTAMP:20261130T170409Z
 DESCRIPTION:退伍侦察兵尊言在境外遭遇突发冲突与恶意诬
  陷。为营救身陷险境的同伴陈旭、洗刷自身污名、守护
  无辜人质，尊言凭借专业能力与坚定意志组建临时小队
@@ -225,7 +237,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《花谢花又开》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261129T170407Z
+DTSTAMP:20261130T170409Z
 DESCRIPTION:七年婚姻亮起红灯，事业风暴骤起，两人在债
  务与流言的寒冬里被迫并肩。没有轰轰烈烈，只有深夜
  一碗热粥、一句笨拙的安慰。风雨中紧握的手，让枯萎
@@ -233,9 +245,20 @@ DESCRIPTION:七年婚姻亮起红灯，事业风暴骤起，两人在债
  35646/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:《我们的太空》
+DTSTART;VALUE=DATE:20270119
+DTSTAMP:20261130T170409Z
+DESCRIPTION:被“抢”到内蒙古四子王旗“星航小学”上学
+ 的肖宇宙，在这里遇到了两个特殊的同学，一位说自己
+ 是“航天员的亲人”，一位像“行走的航天百科”。三
+ 人从竞争到并肩作战，最后用火山土豆和鸿雁等为灵感
+ 造出了最神奇航模。多年后他从火星归来，开舱迎接他
+ 的竟是……\n豆瓣链接：https://movie.douban.com/subject/37522788/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:《流浪地球3(上)》
 DTSTART;VALUE=DATE:20270206
-DTSTAMP:20261129T170407Z
+DTSTAMP:20261130T170409Z
 DESCRIPTION:太阳即将毁灭，人类在地球表面建造出巨大的
  推进器，寻找新的家园。然而宇宙之路危机四伏，为了
  拯救地球，为了人类能在漫长的2500年后抵达新家园，最
@@ -245,7 +268,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《河的女儿》
 DTSTART;VALUE=DATE:20270308
-DTSTAMP:20261129T170407Z
+DTSTAMP:20261130T170409Z
 DESCRIPTION:这是一部与国际知名作家虹影的生命经历息息
  相关的纪录片，改编自她的自传《饥饿的女儿》，是虹
  影的真实经历，通过三代女性之间不可重复的生命往事
