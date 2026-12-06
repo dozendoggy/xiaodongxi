@@ -2,136 +2,20 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//My Calendar//mxm.dk//
 BEGIN:VEVENT
-SUMMARY:《沙丘2》
-DTSTART;VALUE=DATE:20261204
-DTSTAMP:20261202T170411Z
-DESCRIPTION:《沙丘2》承接第一部剧情，讲述保罗·厄崔迪
- （提莫西·查拉梅TimothéeChalamet饰）被帕迪沙皇帝和哈克
- 南人联手灭族后，在厄拉科斯星球遇到弗雷曼女战士契
- 妮（赞达亚Zendaya饰）以及加入弗雷曼人后展开的传奇旅
- 程。保罗与让他家破人亡的阴谋家们开战，同时面临着
- 一生所爱与已知宇宙命运的两难选择。\n豆瓣链接：https:
- //movie.douban.com/subject/35575567/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:《目击者约瑟芬》
-DTSTART;VALUE=DATE:20261204
-DTSTAMP:20261202T170411Z
-DESCRIPTION:8岁的约瑟芬在公园目睹了一场残酷的意外事件
- ，这场经历彻底改变了她的童年，恐惧与焦虑从此如影
- 随形。父亲Damien（查宁·塔图姆饰）与母亲Claire（嘉玛·
- 陈饰）拼尽全力守护女儿，却束手无策。一道残酷的两
- 难摆在全家面前：想要将施暴者绳之以法，就必须让年
- 幼的她站上法庭作证。当正义的代价是让孩子再度直面
- 伤痛，他们该如何选择？\n豆瓣链接：https://movie.douban.com
- /subject/36963105/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:《悲惨世界》
-DTSTART;VALUE=DATE:20261204
-DTSTAMP:20261202T170411Z
-DESCRIPTION:一块面包，服刑19年。出狱后，因受到感化，冉
- ·阿让（文森特·林顿饰）竟成为人人爱戴的市长。他本
- 可以重获新生，却意外让警长沙威（塔哈·拉希姆饰）发
- 现了隐藏身份并被追捕。但他早已承诺照顾去世女工芳
- 汀（诺米·梅兰特饰）的女儿珂赛特（梅根·诺瑟姆饰）
- 。在沙威的通缉下，冉·阿让只能带着珂赛特远走他乡。
- 多年后，珂赛特与青年马吕斯（瓦西里·施耐德饰）相遇
- 相爱。但一场街垒战却将众人推进了难以抗拒的命运漩
- 涡……改编自法国国宝级作家雨果的传世名著《悲惨世
- 界》。\n豆瓣链接：https://movie.douban.com/subject/36778103/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:《蛛楼》
-DTSTART;VALUE=DATE:20261204
-DTSTAMP:20261202T170411Z
-DESCRIPTION:一种致命变异蜘蛛凭借极强的繁殖速度，悄然
- 占领了一栋公寓大楼。它们顺着管道和缝隙渗透到每一
- 层、每一户，人类最熟悉的家已然变成毒蛛的巢。随着
- 住户接连离奇死亡，整栋公寓也被警方迅速封锁，大楼
- 瞬间沦为绝命毒笼，蛛群开启猎杀时刻，公寓管理员赛
- 琳娜（玛蒂尔达·鲁茨饰）能否带领住户拼死求生逃出蛛
- 楼？\n豆瓣链接：https://movie.douban.com/subject/36886420/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:《余生有你》
-DTSTART;VALUE=DATE:20261204
-DTSTAMP:20261202T170411Z
-DESCRIPTION:天性乐观的“浓人”沙丁（黄璐饰）遇上活人
- 微死的“淡人"余生（张子贤饰），一个遭受失恋和疾病
- 的双重暴击，一个循规蹈矩却被人坑得四处赚钱还债。
- 一个有钱没命花，一个没钱不知道怎么活，一段阴差阳
- 错的欢脱之旅，让两人在“好好活着”这个问题上找到
- 了新的答案。\n豆瓣链接：https://movie.douban.com/subject/333842
- 23/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:《编个丈夫》
-DTSTART;VALUE=DATE:20261205
-DTSTAMP:20261202T170411Z
-DESCRIPTION:海边小镇上的一个打渔女（奥利维娅·科尔曼饰
- ），委托篮匠大师（彼特·丁拉基饰）用柳条编了一个丈
- 夫（亚历山大·斯卡斯加德饰），这段离经叛道的爱情在
- 保守的小镇里引起了怒火、嫉妒和轩然大波。\n豆瓣链接
- ：https://movie.douban.com/subject/36618556/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:《火拼》
-DTSTART;VALUE=DATE:20261205
-DTSTAMP:20261202T170411Z
-DESCRIPTION:香港核心商业地带油尖旺地区近日突发连环抢
- 劫大案，区域内多家珠宝店遭遇悍匪团伙的洗劫！奉命
- 执行任务的冲锋队Car3在组长郑志斌（方中信饰）的带领
- 下一路追击，但查探到的线索却令郑志斌心头一紧。原
- 来，悍匪头目阮卓龙（张继聪饰）、阮卓武（安志杰饰
- ）是多年前另一桩持枪抢劫案的在逃要犯。如今两兄弟
- 卷土重来，犯案同时还不断向警方挑衅，令整个警队焦
- 灼且困惑。此外，阮氏兄弟的步步紧逼亦令Car3队员张家
- 和（陈家乐饰）难以自制，郑志斌看在眼里却也有心无
- 力…..宿命般的四人在不断交锋中，揭开了背后尘封已久
- 的秘密……\n豆瓣链接：https://movie.douban.com/subject/36208896/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:《喜欢了你一整个青春》
-DTSTART;VALUE=DATE:20261205
-DTSTAMP:20261202T170411Z
-DESCRIPTION:高中联考失手的小爱被妈妈安排升读名校“一
- 女中”的夜校部，但即使与日校生共享课室和书桌，成
- 绩上的差距却总让小爱心存距离感，自卑感油然而生。
- 幸好共享书桌的“桌友”敏敏没有因此嫌弃，两人更成
- 为好友，甚至一同喜欢上隔壁学校的资优男生卢克。为
- 了方便走堂，两人经常互换校服，但小爱渐渐舍不得日
- 校生的制服光环，更使用冒牌的一女中身份，瞒着敏敏
- 接近卢克，巨大的谎言坑洞最终变得一发不可收拾。\n豆
- 瓣链接：https://movie.douban.com/subject/36494168/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:《请不走的门神》
-DTSTART;VALUE=DATE:20261205
-DTSTAMP:20261202T170411Z
-DESCRIPTION:年关将至，债主武争良（郭富城饰）上门讨要
- 一笔赛鸽借款，欠债人却早已潜逃，家里只剩还在上小
- 学的留守姐弟李银秀（赵轩瑩饰）、李金龙（梁宗耀饰
- ）。武争良整日围堵姐弟逼问其父下落，姐弟却给他惹
- 出一系列啼笑皆非的麻烦。折腾下来，债主反成“保姆
- ”，三人竟也凑成一个“临时家庭”。除夕夜，姐弟父
- 亲突然归来，矛盾一触即发，武争良将如何抉择......\n豆
- 瓣链接：https://movie.douban.com/subject/35115882/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:《西游记之真假美猴王》
-DTSTART;VALUE=DATE:20261205
-DTSTAMP:20261202T170411Z
-DESCRIPTION:讲述了唐僧师徒四人去西天取经途中，悟空偶
- 遇五百年前同自己一起“大闹天宫”的兄弟六耳。六耳
- 希望悟空为当年一战复仇，这使悟空陷入了两难的境地
- 。两人的矛盾愈演愈烈，而这背后似乎隐藏着更大的阴
- 谋。\n豆瓣链接：https://movie.douban.com/subject/35496649/
+SUMMARY:《戴高乐之战：淬炼时代》
+DTSTART;VALUE=DATE:20261211
+DTSTAMP:20261206T170342Z
+DESCRIPTION:聚焦1940年法国战败的至暗时刻，那时的戴高乐
+ 在举国弥漫的投降氛围中孤身奔赴伦敦，发表著名的“6
+ ·18宣言”，在没有军队、缺少官方支持的困境下，艰难
+ 游说盟国，一点点集结起散落的抵抗力量，搭建起“自
+ 由法国”的根基，扛起救国旗帜。\n豆瓣链接：https://movi
+ e.douban.com/subject/35524329/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《偷偷藏不住》
 DTSTART;VALUE=DATE:20261212
-DTSTAMP:20261202T170411Z
+DTSTAMP:20261206T170342Z
 DESCRIPTION:暗恋这件事，偷偷藏不住。桑稚青春里最隐秘
  的少女心事，是喜欢上哥哥桑延的大学室友段嘉许。这
  份因为年龄差距不敢言说的青涩暗恋，被小桑稚笨拙地
@@ -144,7 +28,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《灰耳朵也是勇士》
 DTSTART;VALUE=DATE:20261212
-DTSTAMP:20261202T170411Z
+DTSTAMP:20261206T170342Z
 DESCRIPTION:贪吃、胆小又不着调的小马“灰耳朵”，竟驮
  着至关重要的电台与密码本，跟着红军小分队踏上漫漫
  征途。它因偷吃玉米不慎暴露行踪、惹出大祸，也在翻
@@ -159,7 +43,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《园长妈妈》
 DTSTART;VALUE=DATE:20261212
-DTSTAMP:20261202T170411Z
+DTSTAMP:20261206T170342Z
 DESCRIPTION:电影将目光聚焦困境儿童，从“孤儿与事实无
  人抚养儿童”这一特殊、脆弱群体的养育问题，纪实呈
  现了湘西州慈爱园如何从生活照料、教育保障、心理辅
@@ -170,7 +54,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《复仇者联盟5》
 DTSTART;VALUE=DATE:20261216
-DTSTAMP:20261202T170411Z
+DTSTAMP:20261206T170342Z
 DESCRIPTION:影片讲述了来自三个不同宇宙的英雄面对前所
  未有的生存威胁，跨宇宙集结再掀对决的传奇故事。\n豆
  瓣链接：https://movie.douban.com/subject/36011202/
@@ -178,7 +62,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《师生》
 DTSTART;VALUE=DATE:20261218
-DTSTAMP:20261202T170411Z
+DTSTAMP:20261206T170342Z
 DESCRIPTION:1914年，一代伟人毛泽东来到湖南第一师范学校
  求学。在这里，他遇到了影响他一生的四位老师，杨昌
  济，徐特立，袁吉六，张干。在与老师的交流学习中，
@@ -186,9 +70,21 @@ DESCRIPTION:1914年，一代伟人毛泽东来到湖南第一师范学校
  接：https://movie.douban.com/subject/37365832/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:《倒“忌”时》
+DTSTART;VALUE=DATE:20261218
+DTSTAMP:20261206T170342Z
+DESCRIPTION:影片讲述了方晴（詹媛源饰）陷入了一个恐怖
+ 的轮回迷局，凌晨一过十二点就是她的男友肖军（王晨
+ 阳饰）的忌日，必死无疑。在这恐怖的一天当中，尸变
+ 、车祸、谋杀反复不断上演，带血的乌鸦预示背后藏着
+ 一股神秘力量。层层反转直至让你后背发凉，不到最后
+ 一刻，永远猜不到真相是什么！\n豆瓣链接：https://movie.d
+ ouban.com/subject/37930778/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:《沙丘3》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261202T170411Z
+DTSTAMP:20261206T170342Z
 DESCRIPTION:故事发生在保罗·厄崔迪掌控帝国近二十年后，
  此时的他已是一位冷酷无情的皇帝。当过去的盟友神秘
  回归，新的威胁接踵而至，反叛阴谋危机四伏…他必须
@@ -202,16 +98,27 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《愤怒的小鸟3》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261202T170411Z
+DTSTAMP:20261206T170342Z
 DESCRIPTION:胖红与炫舞银组建家庭，并迎来三个孩子，飞
  镖黄、炸弹黑也欢乐回归，一起组队迎接鸟生新挑战，
  全新的故事与冒险就此开启……\n豆瓣链接：https://movie.d
  ouban.com/subject/35060143/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:《五月天5525大电影：昨日重现》
+DTSTART;VALUE=DATE:20261231
+DTSTAMP:20261206T170342Z
+DESCRIPTION:聚焦巡回经典现场，定格最具共鸣的舞台时刻
+ 。电影收录巡演中最具代表性的舞台段落，包含跨年场
+ 烟火、彩带、万人合唱、全场灯海等经典画面。选择在
+ 跨年夜上映，是希望在年末时刻，用一场满载回忆的舞
+ 台影像，和听众一起整理时光、告别旧岁。\n豆瓣链接：
+ https://movie.douban.com/subject/39065432/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:《活久久》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261202T170411Z
+DTSTAMP:20261206T170342Z
 DESCRIPTION:改编自感动全网的“霍九九”真实故事：乐观
  开朗的律所女孩许倩（张艺凡饰）与逗趣幽默的广告公
  司经理乔一泽（陈立农饰）在网络因共同爱好结识并陷
@@ -226,7 +133,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《狼牙行动》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261202T170411Z
+DTSTAMP:20261206T170342Z
 DESCRIPTION:退伍侦察兵尊言在境外遭遇突发冲突与恶意诬
  陷。为营救身陷险境的同伴陈旭、洗刷自身污名、守护
  无辜人质，尊言凭借专业能力与坚定意志组建临时小队
@@ -235,9 +142,28 @@ DESCRIPTION:退伍侦察兵尊言在境外遭遇突发冲突与恶意诬
  ct/38412138/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:《骗我一辈子》
+DTSTART;VALUE=DATE:20261231
+DTSTAMP:20261206T170342Z
+DESCRIPTION:中年音乐制作人骆阳与年轻的女歌手程心儿结
+ 婚后生下有音乐天赋的女儿骆可可。骆阳为创作的一首
+ 歌曲使得程心儿一炮而红。但由于夫妻俩工作繁忙而忽
+ 略女儿的照顾，一次意外导致骆可可高烧后失明，导致
+ 程心儿精神衰弱而失踪。在记者围攻下，骆阳决定放弃
+ 一切搬到一个偏远的村庄独自照顾失明的女儿骆可可。
+ 虽然可可失明，但骆阳想尽办法营造了一个与世隔绝的
+ 童话世界让可可不知道自己与别的小朋友不一样。两人
+ 住的小村庄里与一群老人和留守儿童为邻。程心儿身体
+ 恢复后，到处寻找骆阳与可可的下落。程心儿寻找到骆
+ 阳与骆可可时，两人对可可的教育方式有着不一样的价
+ 值观而产生矛盾。最后乐观勇敢的骆可可化解了骆阳与
+ 程心儿的心结。\n豆瓣链接：https://movie.douban.com/subject/374
+ 69798/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:《花谢花又开》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261202T170411Z
+DTSTAMP:20261206T170342Z
 DESCRIPTION:七年婚姻亮起红灯，事业风暴骤起，两人在债
  务与流言的寒冬里被迫并肩。没有轰轰烈烈，只有深夜
  一碗热粥、一句笨拙的安慰。风雨中紧握的手，让枯萎
@@ -245,9 +171,20 @@ DESCRIPTION:七年婚姻亮起红灯，事业风暴骤起，两人在债
  35646/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:《勇敢者游戏3：失控世界》
+DTSTART;VALUE=DATE:20270109
+DTSTAMP:20261206T170342Z
+DESCRIPTION:游戏程序崩盘破次元入侵，经典角色闯入现实
+ ，结果因卡在“试玩模式”疯狂出bug。大型野兽加各路NP
+ C组团进城“撒野团建”，都市秒变真人冒险副本！为拯
+ 救虚实两个世界的命运，斯宾塞率领小队重返游戏，这
+ 一次，他们将直面前所未有的致命危机。\n豆瓣链接：htt
+ ps://movie.douban.com/subject/34927979/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:《我们的太空》
 DTSTART;VALUE=DATE:20270119
-DTSTAMP:20261202T170411Z
+DTSTAMP:20261206T170342Z
 DESCRIPTION:被“抢”到内蒙古四子王旗“星航小学”上学
  的肖宇宙，在这里遇到了两个特殊的同学，一位说自己
  是“航天员的亲人”，一位像“行走的航天百科”。三
@@ -258,7 +195,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《流浪地球3(上)》
 DTSTART;VALUE=DATE:20270206
-DTSTAMP:20261202T170411Z
+DTSTAMP:20261206T170342Z
 DESCRIPTION:太阳即将毁灭，人类在地球表面建造出巨大的
  推进器，寻找新的家园。然而宇宙之路危机四伏，为了
  拯救地球，为了人类能在漫长的2500年后抵达新家园，最
@@ -268,12 +205,26 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《河的女儿》
 DTSTART;VALUE=DATE:20270308
-DTSTAMP:20261202T170411Z
+DTSTAMP:20261206T170342Z
 DESCRIPTION:这是一部与国际知名作家虹影的生命经历息息
  相关的纪录片，改编自她的自传《饥饿的女儿》，是虹
  影的真实经历，通过三代女性之间不可重复的生命往事
  ，来重温重庆这座长江上游城市的记忆，进而思考母女
  关系、人类的情感与命运在近一个世纪的复杂处境。\n豆
  瓣链接：https://movie.douban.com/subject/38902954/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:《不可逾越》
+DTSTART;VALUE=DATE:20270417
+DTSTAMP:20261206T170342Z
+DESCRIPTION:税务干部李威（黄景瑜饰）配合警方捣毁虚开
+ 发票窝点，在追捕行动中，霍氏集团创始人霍兆龙（姜
+ 武饰）之子霍成因车祸意外身亡。丧子的霍兆龙迁怒于
+ 李威，誓要他以命抵命，令心腹许智杰（韩庚饰）不惜
+ 代价摆平此事。重重阻碍之下，李威毫不退缩，死咬线
+ 索深挖到底，撕开霍氏集团的伪装——看似繁忙的生产
+ 线背后，竟隐藏着错综复杂的利益链条。而霍氏集团背
+ 后的神秘关系大网，才刚刚露出轮廓……\n豆瓣链接：htt
+ ps://movie.douban.com/subject/36829082/
 END:VEVENT
 END:VCALENDAR
