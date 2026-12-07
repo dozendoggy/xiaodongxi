@@ -4,7 +4,7 @@ PRODID:-//My Calendar//mxm.dk//
 BEGIN:VEVENT
 SUMMARY:《戴高乐之战：淬炼时代》
 DTSTART;VALUE=DATE:20261211
-DTSTAMP:20261206T170342Z
+DTSTAMP:20261207T170355Z
 DESCRIPTION:聚焦1940年法国战败的至暗时刻，那时的戴高乐
  在举国弥漫的投降氛围中孤身奔赴伦敦，发表著名的“6
  ·18宣言”，在没有军队、缺少官方支持的困境下，艰难
@@ -13,9 +13,22 @@ DESCRIPTION:聚焦1940年法国战败的至暗时刻，那时的戴高乐
  e.douban.com/subject/35524329/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:《沧海琴声》
+DTSTART;VALUE=DATE:20261212
+DTSTAMP:20261207T170355Z
+DESCRIPTION:一九三零年代的新加坡，菲与凯因音乐结缘，
+ 怀抱着在世界顶尖舞台上演出的共同梦想。然而，时代
+ 巨变与战火席卷东南亚，两人的命运被硬生生拆散。凯
+ 投身守护家园的行动，将自己的小提琴托付给菲，并承
+ 诺终将归来。数十年后，菲成为享誉盛名的小提琴家，
+ 但她的音乐始终萦绕着她所失去的挚友，以及一段她从
+ 未能真正放下的过去。\n豆瓣链接：https://movie.douban.com/su
+ bject/36575404/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:《偷偷藏不住》
 DTSTART;VALUE=DATE:20261212
-DTSTAMP:20261206T170342Z
+DTSTAMP:20261207T170355Z
 DESCRIPTION:暗恋这件事，偷偷藏不住。桑稚青春里最隐秘
  的少女心事，是喜欢上哥哥桑延的大学室友段嘉许。这
  份因为年龄差距不敢言说的青涩暗恋，被小桑稚笨拙地
@@ -26,9 +39,24 @@ DESCRIPTION:暗恋这件事，偷偷藏不住。桑稚青春里最隐秘
  bject/37452950/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:《王俊凯“当·潮汐漫溢”演唱会》
+DTSTART;VALUE=DATE:20261212
+DTSTAMP:20261207T170355Z
+DESCRIPTION:当潮汐漫溢，思念涌向岸堤，在这里，彼此的
+ 爱意永不退潮。王俊凯首部演唱会电影，年末银幕音乐
+ 盛宴！出道13年，王俊凯首度开启个人巡演，以成熟独立
+ 音乐人身份，献上一系列酣畅淋漓的重磅舞台。2026「当
+ ・潮汐漫溢」巡回演唱会，是王俊凯亲手构建的潮汐音
+ 乐宇宙，以日升月落、潮汐涌动为舞台概念。错落铺展
+ 的全新歌单，灯光与旋律交织，心跳在乐园盘旋，王俊
+ 凯释放无限音乐魅力，把舞台热浪搬上银幕，邀你共赴
+ 一场银幕的盛大狂欢！\n豆瓣链接：https://movie.douban.com/su
+ bject/39049133/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:《灰耳朵也是勇士》
 DTSTART;VALUE=DATE:20261212
-DTSTAMP:20261206T170342Z
+DTSTAMP:20261207T170355Z
 DESCRIPTION:贪吃、胆小又不着调的小马“灰耳朵”，竟驮
  着至关重要的电台与密码本，跟着红军小分队踏上漫漫
  征途。它因偷吃玉米不慎暴露行踪、惹出大祸，也在翻
@@ -43,7 +71,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《园长妈妈》
 DTSTART;VALUE=DATE:20261212
-DTSTAMP:20261206T170342Z
+DTSTAMP:20261207T170355Z
 DESCRIPTION:电影将目光聚焦困境儿童，从“孤儿与事实无
  人抚养儿童”这一特殊、脆弱群体的养育问题，纪实呈
  现了湘西州慈爱园如何从生活照料、教育保障、心理辅
@@ -54,7 +82,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《复仇者联盟5》
 DTSTART;VALUE=DATE:20261216
-DTSTAMP:20261206T170342Z
+DTSTAMP:20261207T170355Z
 DESCRIPTION:影片讲述了来自三个不同宇宙的英雄面对前所
  未有的生存威胁，跨宇宙集结再掀对决的传奇故事。\n豆
  瓣链接：https://movie.douban.com/subject/36011202/
@@ -62,7 +90,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《师生》
 DTSTART;VALUE=DATE:20261218
-DTSTAMP:20261206T170342Z
+DTSTAMP:20261207T170355Z
 DESCRIPTION:1914年，一代伟人毛泽东来到湖南第一师范学校
  求学。在这里，他遇到了影响他一生的四位老师，杨昌
  济，徐特立，袁吉六，张干。在与老师的交流学习中，
@@ -72,7 +100,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《倒“忌”时》
 DTSTART;VALUE=DATE:20261218
-DTSTAMP:20261206T170342Z
+DTSTAMP:20261207T170355Z
 DESCRIPTION:影片讲述了方晴（詹媛源饰）陷入了一个恐怖
  的轮回迷局，凌晨一过十二点就是她的男友肖军（王晨
  阳饰）的忌日，必死无疑。在这恐怖的一天当中，尸变
@@ -84,7 +112,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《沙丘3》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261206T170342Z
+DTSTAMP:20261207T170355Z
 DESCRIPTION:故事发生在保罗·厄崔迪掌控帝国近二十年后，
  此时的他已是一位冷酷无情的皇帝。当过去的盟友神秘
  回归，新的威胁接踵而至，反叛阴谋危机四伏…他必须
@@ -98,7 +126,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《愤怒的小鸟3》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261206T170342Z
+DTSTAMP:20261207T170355Z
 DESCRIPTION:胖红与炫舞银组建家庭，并迎来三个孩子，飞
  镖黄、炸弹黑也欢乐回归，一起组队迎接鸟生新挑战，
  全新的故事与冒险就此开启……\n豆瓣链接：https://movie.d
@@ -107,7 +135,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《五月天5525大电影：昨日重现》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261206T170342Z
+DTSTAMP:20261207T170355Z
 DESCRIPTION:聚焦巡回经典现场，定格最具共鸣的舞台时刻
  。电影收录巡演中最具代表性的舞台段落，包含跨年场
  烟火、彩带、万人合唱、全场灯海等经典画面。选择在
@@ -118,7 +146,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《活久久》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261206T170342Z
+DTSTAMP:20261207T170355Z
 DESCRIPTION:改编自感动全网的“霍九九”真实故事：乐观
  开朗的律所女孩许倩（张艺凡饰）与逗趣幽默的广告公
  司经理乔一泽（陈立农饰）在网络因共同爱好结识并陷
@@ -133,7 +161,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《狼牙行动》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261206T170342Z
+DTSTAMP:20261207T170355Z
 DESCRIPTION:退伍侦察兵尊言在境外遭遇突发冲突与恶意诬
  陷。为营救身陷险境的同伴陈旭、洗刷自身污名、守护
  无辜人质，尊言凭借专业能力与坚定意志组建临时小队
@@ -144,7 +172,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《骗我一辈子》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261206T170342Z
+DTSTAMP:20261207T170355Z
 DESCRIPTION:中年音乐制作人骆阳与年轻的女歌手程心儿结
  婚后生下有音乐天赋的女儿骆可可。骆阳为创作的一首
  歌曲使得程心儿一炮而红。但由于夫妻俩工作繁忙而忽
@@ -163,7 +191,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《花谢花又开》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261206T170342Z
+DTSTAMP:20261207T170355Z
 DESCRIPTION:七年婚姻亮起红灯，事业风暴骤起，两人在债
  务与流言的寒冬里被迫并肩。没有轰轰烈烈，只有深夜
  一碗热粥、一句笨拙的安慰。风雨中紧握的手，让枯萎
@@ -173,7 +201,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《勇敢者游戏3：失控世界》
 DTSTART;VALUE=DATE:20270109
-DTSTAMP:20261206T170342Z
+DTSTAMP:20261207T170355Z
 DESCRIPTION:游戏程序崩盘破次元入侵，经典角色闯入现实
  ，结果因卡在“试玩模式”疯狂出bug。大型野兽加各路NP
  C组团进城“撒野团建”，都市秒变真人冒险副本！为拯
@@ -184,7 +212,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《我们的太空》
 DTSTART;VALUE=DATE:20270119
-DTSTAMP:20261206T170342Z
+DTSTAMP:20261207T170355Z
 DESCRIPTION:被“抢”到内蒙古四子王旗“星航小学”上学
  的肖宇宙，在这里遇到了两个特殊的同学，一位说自己
  是“航天员的亲人”，一位像“行走的航天百科”。三
@@ -195,7 +223,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《流浪地球3(上)》
 DTSTART;VALUE=DATE:20270206
-DTSTAMP:20261206T170342Z
+DTSTAMP:20261207T170355Z
 DESCRIPTION:太阳即将毁灭，人类在地球表面建造出巨大的
  推进器，寻找新的家园。然而宇宙之路危机四伏，为了
  拯救地球，为了人类能在漫长的2500年后抵达新家园，最
@@ -203,9 +231,19 @@ DESCRIPTION:太阳即将毁灭，人类在地球表面建造出巨大的
  生死之战。\n豆瓣链接：https://movie.douban.com/subject/36212391/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:《熊出没·我们》
+DTSTART;VALUE=DATE:20270206
+DTSTAMP:20261207T170355Z
+DESCRIPTION:与熊大争吵后的熊二负气离家，一觉醒来，竟
+ 再也找不到熊大。寻兄无果的绝望之际，熊二偶遇了赫
+ 爻族神秘少女吉拉。为了找回熊大，熊二在吉拉的指引
+ 下踏上旅程。却不知，自己正一步步走向一个巨大的阴
+ 谋。\n豆瓣链接：https://movie.douban.com/subject/38923466/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:《河的女儿》
 DTSTART;VALUE=DATE:20270308
-DTSTAMP:20261206T170342Z
+DTSTAMP:20261207T170355Z
 DESCRIPTION:这是一部与国际知名作家虹影的生命经历息息
  相关的纪录片，改编自她的自传《饥饿的女儿》，是虹
  影的真实经历，通过三代女性之间不可重复的生命往事
@@ -216,7 +254,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《不可逾越》
 DTSTART;VALUE=DATE:20270417
-DTSTAMP:20261206T170342Z
+DTSTAMP:20261207T170355Z
 DESCRIPTION:税务干部李威（黄景瑜饰）配合警方捣毁虚开
  发票窝点，在追捕行动中，霍氏集团创始人霍兆龙（姜
  武饰）之子霍成因车祸意外身亡。丧子的霍兆龙迁怒于
