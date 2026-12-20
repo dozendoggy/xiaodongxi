@@ -2,164 +2,374 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//My Calendar//mxm.dk//
 BEGIN:VEVENT
-SUMMARY:《师生》
-DTSTART;VALUE=DATE:20261218
-DTSTAMP:20261216T170347Z
-DESCRIPTION:无简介\n豆瓣链接：https://movie.douban.com/subject/373
- 65832/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:《倒“忌”时》
-DTSTART;VALUE=DATE:20261218
-DTSTAMP:20261216T170347Z
-DESCRIPTION:无简介\n豆瓣链接：https://movie.douban.com/subject/379
- 30778/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:《恰同学少年》
 DTSTART;VALUE=DATE:20261226
-DTSTAMP:20261216T170347Z
-DESCRIPTION:无简介\n豆瓣链接：https://movie.douban.com/subject/364
- 05676/
+DTSTAMP:20261220T170436Z
+DESCRIPTION:该片围绕20世纪初，青年时代的毛泽东、蔡和森
+ 、向警予、杨开慧革命先辈在湖南一师求学时期的青春
+ 校园生活，展现他们立志求学，寻找人生方向，探索救
+ 国救民道路的故事。\n豆瓣链接：https://movie.douban.com/subje
+ ct/36405676/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《沙丘3》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261216T170347Z
-DESCRIPTION:无简介\n豆瓣链接：https://movie.douban.com/subject/367
- 87273/
+DTSTAMP:20261220T170436Z
+DESCRIPTION:故事发生在保罗·厄崔迪掌控帝国近二十年后，
+ 此时的他已是一位冷酷无情的皇帝。当过去的盟友神秘
+ 回归，新的威胁接踵而至，反叛阴谋危机四伏…他必须
+ 直面自己统治的结果。帝国崩塌的幻象始终纠缠着他，
+ 昔日至爱再度现身，保罗被卷入一场巨大的阴谋之中，
+ 而契妮正处在风暴的中心。随着敌人步步逼近，保罗将
+ 不得不直面权力的代价，以及所爱之人的命运。影片改
+ 编自弗兰克·赫伯特所著《沙丘：救世主》。\n豆瓣链接
+ ：https://movie.douban.com/subject/36787273/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《无名之辈：意义非凡》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261216T170347Z
-DESCRIPTION:无简介\n豆瓣链接：https://movie.douban.com/subject/363
- 11677/
+DTSTAMP:20261220T170436Z
+DESCRIPTION:一笔回不来的账，即将燃尽小老板工厂里摇摇
+ 欲坠的灯火，更要熄灭工人们回家的希望。一根断指，
+ 紧紧扼住了意大利龙王帮老江湖们残破的咽喉，更戳碎
+ 了年轻人辞旧迎新的幻想。隔着半个地球，两桩倒霉事
+ ，在年末的寒风里撞了个满怀。生路还没找着，麻烦已
+ 经成团。新年的钟声就要敲响，谁能给这一地烂摊子指
+ 条明路?\n豆瓣链接：https://movie.douban.com/subject/36311677/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《愤怒的小鸟3》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261216T170347Z
-DESCRIPTION:无简介\n豆瓣链接：https://movie.douban.com/subject/350
- 60143/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:《五月天5525大电影：昨日重现》
-DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261216T170347Z
-DESCRIPTION:无简介\n豆瓣链接：https://movie.douban.com/subject/390
- 65432/
+DTSTAMP:20261220T170436Z
+DESCRIPTION:胖红与炫舞银组建家庭，并迎来三个孩子，飞
+ 镖黄、炸弹黑也欢乐回归，一起组队迎接鸟生新挑战，
+ 全新的故事与冒险就此开启……\n豆瓣链接：https://movie.d
+ ouban.com/subject/35060143/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《林冲：风雪山神庙》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261216T170347Z
-DESCRIPTION:无简介\n豆瓣链接：https://movie.douban.com/subject/372
- 15145/
+DTSTAMP:20261220T170436Z
+DESCRIPTION:北宋末年，贪腐横行、小人当道。八十万禁军
+ 教头林冲遭连环陷害，蒙冤发配沧州。他一忍再忍只求
+ 安稳，却换来无耻小人一狠再狠赶尽杀绝。老实人被逼
+ 至绝境，忍无可忍，便不必再忍！风雪之中，他提枪而
+ 起，新仇旧账，一并清算！\n豆瓣链接：https://movie.douban.
+ com/subject/37215145/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:《五月天5525大电影：昨日重现》
+DTSTART;VALUE=DATE:20261231
+DTSTAMP:20261220T170436Z
+DESCRIPTION:这是一部五月天与“你”共同出演、超790万人
+ 次共同完成的电影。影片将横跨三大洲、23城、共计162场
+ 演出的《MAYDAY#5525LIVETOUR五月天[回到那一天]25周年巡回演
+ 唱会》搬上大银幕，定格最具共鸣的舞台时刻，回顾五
+ 月天从籍籍无名走到人声鼎沸，与“你”一同走过的这25
+ +年。影片选择年末时刻上映，希望能用全新的视角、沉
+ 浸式的银幕体验，和观众一起嗨唱跨年。\n豆瓣链接：htt
+ ps://movie.douban.com/subject/39065432/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《见春天》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261216T170347Z
-DESCRIPTION:无简介\n豆瓣链接：https://movie.douban.com/subject/372
- 34528/
+DTSTAMP:20261220T170436Z
+DESCRIPTION:魏清越（陈飞宇饰）和江渡（王影璐饰）的青
+ 春故事，始于一封没有署名的信。江渡一直以“捉刀客
+ ”的身份替好友给魏清越写情书，一封封匿名信见证了
+ 他们双向暗恋的秘密。两颗孤独的心彼此守护，却在命
+ 运的捉弄下走向分别。就在魏清越寻找江渡的第十二个
+ 年头，两人宿命般地重逢，年少时没能说出口的情愫，
+ 再度汹涌而至。记忆中的彼此是否依旧？约定好的春天
+ 还能否抵达？影片改编自纵虎嗅花在晋江连载的小说《
+ 见春天》。\n豆瓣链接：https://movie.douban.com/subject/37234528/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《活久久》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261216T170347Z
-DESCRIPTION:无简介\n豆瓣链接：https://movie.douban.com/subject/384
- 43833/
+DTSTAMP:20261220T170436Z
+DESCRIPTION:改编自感动全网的“霍九九”真实故事：乐观
+ 开朗的律所女孩许倩（张艺凡饰）与逗趣幽默的广告公
+ 司经理乔一泽（陈立农饰）在网络因共同爱好结识并陷
+ 入爱河。在新婚后的蜜月旅行中，命运却开了一个最残
+ 忍的玩笑，爱情、事业、亲友的重压兜头而来。爱笑的
+ 女孩为自己取下新名字“霍九九”，向生命宣战。这对
+ 年轻夫妻决定用一场浪漫又倔强的远行，去证明爱是否
+ 真的能抵达时间尽头，奏响一曲生命的摇滚乐章。不放
+ 弃，不放手。\n豆瓣链接：https://movie.douban.com/subject/384438
+ 33/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《狼牙行动》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261216T170347Z
-DESCRIPTION:无简介\n豆瓣链接：https://movie.douban.com/subject/384
- 12138/
+DTSTAMP:20261220T170436Z
+DESCRIPTION:退伍侦察兵尊言在境外遭遇突发冲突与恶意诬
+ 陷。为营救身陷险境的同伴陈旭、洗刷自身污名、守护
+ 无辜人质，尊言凭借专业能力与坚定意志组建临时小队
+ ，深入险境与不法团伙展开激烈对抗，在重重危机中坚
+ 守正义、探寻真相。\n豆瓣链接：https://movie.douban.com/subje
+ ct/38412138/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《骗我一辈子》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261216T170347Z
-DESCRIPTION:无简介\n豆瓣链接：https://movie.douban.com/subject/374
+DTSTAMP:20261220T170436Z
+DESCRIPTION:中年音乐制作人骆阳与年轻的女歌手程心儿结
+ 婚后生下有音乐天赋的女儿骆可可。骆阳为创作的一首
+ 歌曲使得程心儿一炮而红。但由于夫妻俩工作繁忙而忽
+ 略女儿的照顾，一次意外导致骆可可高烧后失明，导致
+ 程心儿精神衰弱而失踪。在记者围攻下，骆阳决定放弃
+ 一切搬到一个偏远的村庄独自照顾失明的女儿骆可可。
+ 虽然可可失明，但骆阳想尽办法营造了一个与世隔绝的
+ 童话世界让可可不知道自己与别的小朋友不一样。两人
+ 住的小村庄里与一群老人和留守儿童为邻。程心儿身体
+ 恢复后，到处寻找骆阳与可可的下落。程心儿寻找到骆
+ 阳与骆可可时，两人对可可的教育方式有着不一样的价
+ 值观而产生矛盾。最后乐观勇敢的骆可可化解了骆阳与
+ 程心儿的心结。\n豆瓣链接：https://movie.douban.com/subject/374
  69798/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《花谢花又开》
 DTSTART;VALUE=DATE:20261231
-DTSTAMP:20261216T170347Z
-DESCRIPTION:无简介\n豆瓣链接：https://movie.douban.com/subject/374
+DTSTAMP:20261220T170436Z
+DESCRIPTION:七年婚姻亮起红灯，事业风暴骤起，两人在债
+ 务与流言的寒冬里被迫并肩。没有轰轰烈烈，只有深夜
+ 一碗热粥、一句笨拙的安慰。风雨中紧握的手，让枯萎
+ 的花重新绽放。\n豆瓣链接：https://movie.douban.com/subject/374
  35646/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《明天，会更好》
 DTSTART;VALUE=DATE:20270108
-DTSTAMP:20261216T170347Z
-DESCRIPTION:无简介\n豆瓣链接：https://movie.douban.com/subject/355
- 56002/
+DTSTAMP:20261220T170436Z
+DESCRIPTION:王牌主持人沈佳（周迅饰），在耀眼的职业光
+ 环背后，个人生活却溃不成军。一边是长期“缺位”的
+ 丈夫（王骁饰），一边是高压下失语的女儿（文淇饰）
+ ，更有性格执拗、正与家族遗传病抗争的父亲（田壮壮
+ 饰）。当名存实亡的婚姻以离婚收场，命运也开了最残
+ 酷的玩笑。当记忆开始褪色，沈佳能否在遗忘之前，重
+ 新找回自我？那些与家人共同经历的甜酸苦辣，最终还
+ 能留下多少痕迹？\n豆瓣链接：https://movie.douban.com/subject/
+ 35556002/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《匿名玩家》
 DTSTART;VALUE=DATE:20270108
-DTSTAMP:20261216T170347Z
-DESCRIPTION:无简介\n豆瓣链接：https://movie.douban.com/subject/350
- 59582/
+DTSTAMP:20261220T170436Z
+DESCRIPTION:影片以未来世界为背景，讲述人类与硅基文明
+ 的终极对抗。主角小龙集合着全球算力，在虚拟战场“
+ 星火城”中突破开发者预设的毁灭程序，以东方哲思催
+ 生自由意识的核心剧情引发热议。推介会现场首度曝光
+ “以爱破局”的关键片段，中式古风机甲与超现实主义
+ 科幻的视觉设计，展现了独特的东方科幻美学。电影中
+ ，小龙作为程序代码，在宿命的游戏里逆天改命，最终
+ 诞生自由意识。这一过程不仅充满了冒险与刺激，更引
+ 发了观众对历史、未来、人性与成长的深刻思考。制片
+ 人童瑶表示：《匿名玩家》历时五年打磨，将递归算法
+ 、量子力学等硬核概念融入叙事，力求在科幻框架中探
+ 讨人性最宝贵的价值。\n豆瓣链接：https://movie.douban.com/su
+ bject/35059582/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《勇敢者游戏3：失控世界》
 DTSTART;VALUE=DATE:20270109
-DTSTAMP:20261216T170347Z
-DESCRIPTION:无简介\n豆瓣链接：https://movie.douban.com/subject/349
- 27979/
+DTSTAMP:20261220T170436Z
+DESCRIPTION:游戏程序崩盘破次元入侵，经典角色闯入现实
+ ，结果因卡在“试玩模式”疯狂出bug。大型野兽加各路NP
+ C组团进城“撒野团建”，都市秒变真人冒险副本！为拯
+ 救虚实两个世界的命运，斯宾塞率领小队重返游戏，这
+ 一次，他们将直面前所未有的致命危机。\n豆瓣链接：htt
+ ps://movie.douban.com/subject/34927979/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:《暮光之城》
+DTSTART;VALUE=DATE:20270113
+DTSTAMP:20261220T170436Z
+DESCRIPTION:因为父母离异，贝拉（克里斯汀·斯图尔特Kriste
+ nStewart饰）随父亲来到小镇生活。在新学校里，贝拉留意
+ 到一群举止诡异的怪人，他们特立独行，很是神秘。在
+ 实验课上，她遇到了怪人中的一个——金发帅哥爱德华
+ （罗伯特·帕丁森RobertPattinson饰），他俊朗的外形与出众
+ 的谈吐令她着迷。在交往中，贝拉渐渐对爱德华产生了
+ 感情，但其他怪人对她心存戒备。与此同时，小镇里接
+ 连发生死亡事件，贝拉的父亲是警察，负责调查此案。
+ 然而，警方的介入并没有阻止死亡威胁的蔓延。在一次
+ 意外中，爱德华救出了贝拉。从此，她发现他拥有异于
+ 常人的超能力，开始怀疑对方是杀人凶手。在事实面前
+ ，爱德华对她坦白，自己是素食吸血鬼，所以凶手另有
+ 其人。在杀人凶案的羁绊中，一场人鬼之恋由此展开…
+ …\n豆瓣链接：https://movie.douban.com/subject/2268359/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:《暮光之城2：新月》
+DTSTART;VALUE=DATE:20270114
+DTSTAMP:20261220T170436Z
+DESCRIPTION:贝拉（克里斯汀•斯图尔特KristenStewart饰）的18
+ 岁生日到了，父亲送了她礼物。爱德华（罗伯特•帕丁
+ 森RobertPattinson饰）大方示爱，并为她讲述了意大利吸血
+ 鬼王族的传奇。爱德华的红发妹妹爱丽丝（阿什丽•格
+ 林尼AshleyGreene饰）特意为贝拉举办的生日派对\,期间\,贝
+ 拉无意中划伤了手臂，遭到加斯帕的袭击，靠着爱德华
+ 的庇护，才逃过一劫。不过，此后，爱德华逐渐疏远贝
+ 拉，并提出了分手。这令贝拉心寒，但爱德华也有苦衷
+ ，仍在暗中保护贝拉。贝拉处于空窗期，昔日老友雅各
+ 布（泰勒•洛特TaylorLautner饰）嘘寒问暖，两人的关系也
+ 由此升温。此后\,贝拉因为跳崖获救\,才得知雅各布是狼
+ 人\,专门对付吸血鬼。与此同时，不知情的爱德华以为贝
+ 拉自杀，心灰意冷，来到意大利请求王族结束自己的生
+ 命……本片根据美国女作家斯蒂芬妮•梅尔（StephanieMeyer
+ ）的畅销小说《暮光之城：新月》改编。\n豆瓣链接：htt
+ ps://movie.douban.com/subject/3148027/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:《暮光之城3：月食》
+DTSTART;VALUE=DATE:20270115
+DTSTAMP:20261220T170436Z
+DESCRIPTION:贝拉（克里斯汀•斯图尔特KristenStewart饰）即将
+ 毕业，她与爱德华（罗伯特•帕丁森RobertPattinson饰）在
+ 婚姻问题尚有分歧。父亲总担心女儿跟爱德华交往会吃
+ 亏，但是爱德华保守派风格令他安心。雅各布（泰勒•
+ 洛特纳TaylorLautner饰）看到爱德华与贝拉依旧如胶似漆，
+ 内心十分挣扎。他感应到贝拉对自己的感觉，并私下对
+ 她示爱。在强吻遭拒后，两人不欢而散。贝拉的衣物神
+ 秘被盗，同时爱丽丝感到昔日库伦家族的维多利亚正在
+ 准备为死去的詹姆斯复仇。后者组建了一支吸血鬼新生
+ 儿军团，正在赶往此地，来势汹汹，不可不防。于是，
+ 库伦家族决定积极备战。考虑到贝拉的安全，雅各布也
+ 决定加入，昔日宿敌结盟，联手对抗外来的恶势力。然
+ 而大战在即，贝拉却还纠缠在同爱德华和雅各布的感情
+ 之间，难以抉择……\n豆瓣链接：https://movie.douban.com/subje
+ ct/3289086/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《少年歌行》
 DTSTART;VALUE=DATE:20270115
-DTSTAMP:20261216T170347Z
+DTSTAMP:20261220T170436Z
 DESCRIPTION:无简介\n豆瓣链接：https://movie.douban.com/subject/372
  91768/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《奇迹男孩》
 DTSTART;VALUE=DATE:20270116
-DTSTAMP:20261216T170347Z
-DESCRIPTION:无简介\n豆瓣链接：https://movie.douban.com/subject/267
- 87574/
+DTSTAMP:20261220T170436Z
+DESCRIPTION:奥吉（雅各布·特瑞布雷JacobTremblay饰）是一个10
+ 岁的男孩，除了头戴一个巨大的太空头盔外，他和其他
+ 的同年龄孩子别无二致。头盔下隐藏了奥吉因为各种手
+ 术而伤痕累累的脸庞，它不仅完美的隐藏起了奥吉脆弱
+ 自卑的内心，也成功的防止了奥吉的模样吓到别的孩子
+ 。奥吉没有上过学，他的所有文化知识都是母亲伊莎贝
+ 尔（朱莉娅·罗伯茨JuliaRoberts饰）在家教授给他的。然而
+ ，伊莎贝尔渐渐感觉到，家庭课堂无法满足奥吉的成长
+ 需要，除了学习知识，奥吉还必须学会的，是如何同除
+ 了家人以外的人交流。在忧虑重重之中，伊莎贝尔将奥
+ 吉送入了一间公立学校里，在那里，奥吉面临的是他人
+ 生中必须要战胜的挑战。\n豆瓣链接：https://movie.douban.com
+ /subject/26787574/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《我们的太空》
 DTSTART;VALUE=DATE:20270119
-DTSTAMP:20261216T170347Z
-DESCRIPTION:无简介\n豆瓣链接：https://movie.douban.com/subject/375
- 22788/
+DTSTAMP:20261220T170436Z
+DESCRIPTION:被“抢”到内蒙古四子王旗“星航小学”上学
+ 的肖宇宙，在这里遇到了两个特殊的同学，一位说自己
+ 是“航天员的亲人”，一位像“行走的航天百科”。三
+ 人从竞争到并肩作战，最后用火山土豆和鸿雁等为灵感
+ 造出了最神奇航模。多年后他从火星归来，开舱迎接他
+ 的竟是……\n豆瓣链接：https://movie.douban.com/subject/37522788/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:《流浪地球3(上)》
+SUMMARY:《暮光之城4：破晓(上)》
+DTSTART;VALUE=DATE:20270121
+DTSTAMP:20261220T170436Z
+DESCRIPTION:本片根据美国女作家斯蒂芬妮·梅尔的畅销小说
+ 《暮光之城：破晓》改编，是该作的终结篇\,由于篇幅过
+ 长被分为了上下两部。贝拉（克里斯汀·斯图尔特KristenSt
+ ewart饰）与爱德华（罗伯特·帕丁森RobertPattinson饰）历经
+ 磨难终于踏进了婚姻殿堂。婚后爱德华和贝拉去艾思蜜
+ 岛上渡蜜月，度过了一段快乐的时光。不久贝拉发现怀
+ 孕，蜜月提前结束。狼族担心胎儿会对族人构成威胁决
+ 定除掉它。雅各布（泰勒·洛特纳TaylorLautner饰）为保护
+ 贝拉离开狼族，连夜警告库伦家。胎儿生长迅速令贝拉
+ 吃尽苦头。爱德华不忍看她受苦希望她放弃孩子，但贝
+ 拉却坚持要生下。分娩当晚，贝拉大量失血，在她命悬
+ 一线之际，爱德华将装有自己吸血毒液的针管插进贝拉
+ 心脏。另一边王族也注意到了这个新生儿，一场撼动吸
+ 血鬼、狼人和人类世界的对决正悄悄来袭......\n豆瓣链接
+ ：https://movie.douban.com/subject/3289081/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:《暮光之城4：破晓(下)》
+DTSTART;VALUE=DATE:20270122
+DTSTAMP:20261220T170436Z
+DESCRIPTION:在远离喧嚣的崇山峻岭之中，原始密林中央，
+ 贝拉（克里斯汀·斯图尔特KristenStewart饰）与爱人爱德华
+ （罗伯特·帕丁森RobertPattinson饰）以及友人们展开难得的
+ 幸福生活。贝拉正在学习控制体内躁动的吸血鬼欲望，
+ 因为她即将面对那个她和爱人共同孕育出来的小生命蕾
+ 妮斯梅。一切都得到修复与改善，小女孩在父母长辈的
+ 呵护下快乐成长。但是她们离群索居的秘密最终被艾瑞
+ 娜（玛姬·格蕾斯MargaretGrace饰）窥见。传说吸血鬼孩童
+ 因心智不成熟容易带来难以预料的灾难，因此必须被族
+ 人残酷抹杀。听取了艾瑞娜的报告，远在意大利的沃尔
+ 图里家族渐次逼近。贝拉坚信女儿绝非血族，云集世界
+ 各地的库仑家族与狼族相继云集密林木屋，一场史无前
+ 例的战争即将展开……\n豆瓣链接：https://movie.douban.com/su
+ bject/4889554/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:《流浪地球3》
 DTSTART;VALUE=DATE:20270206
-DTSTAMP:20261216T170347Z
-DESCRIPTION:无简介\n豆瓣链接：https://movie.douban.com/subject/362
- 12391/
+DTSTAMP:20261220T170436Z
+DESCRIPTION:太阳即将毁灭，人类在地球表面建造出巨大的
+ 推进器，寻找新的家园。然而宇宙之路危机四伏，为了
+ 拯救地球，为了人类能在漫长的2500年后抵达新家园，最
+ 终，流浪地球时代的年轻人挺身而出，展开争分夺秒的
+ 生死之战。\n豆瓣链接：https://movie.douban.com/subject/36212391/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《熊出没·我们》
 DTSTART;VALUE=DATE:20270206
-DTSTAMP:20261216T170347Z
-DESCRIPTION:无简介\n豆瓣链接：https://movie.douban.com/subject/389
- 23466/
+DTSTAMP:20261220T170436Z
+DESCRIPTION:与熊大争吵后的熊二负气离家，一觉醒来，竟
+ 再也找不到熊大。寻兄无果的绝望之际，熊二偶遇了赫
+ 爻族神秘少女吉拉。为了找回熊大，熊二在吉拉的指引
+ 下踏上旅程。却不知，自己正一步步走向一个巨大的阴
+ 谋。\n豆瓣链接：https://movie.douban.com/subject/38923466/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:《人逢喜事》
+DTSTART;VALUE=DATE:20270206
+DTSTAMP:20261220T170436Z
+DESCRIPTION:表面上，张一（大鹏饰）是离婚律师，背地里
+ ，他是结婚司仪。一边拆散，一边撮合，两副面孔，两
+ 种人生。他本以为自己找到了生财之道，没想到一个巨
+ 大的麻烦也找到了他。\n豆瓣链接：https://movie.douban.com/su
+ bject/37155802/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《河的女儿》
 DTSTART;VALUE=DATE:20270308
-DTSTAMP:20261216T170347Z
-DESCRIPTION:无简介\n豆瓣链接：https://movie.douban.com/subject/389
- 02954/
+DTSTAMP:20261220T170436Z
+DESCRIPTION:这是一部与国际知名作家虹影的生命经历息息
+ 相关的纪录片，改编自她的自传《饥饿的女儿》，是虹
+ 影的真实经历，通过三代女性之间不可重复的生命往事
+ ，来重温重庆这座长江上游城市的记忆，进而思考母女
+ 关系、人类的情感与命运在近一个世纪的复杂处境。\n豆
+ 瓣链接：https://movie.douban.com/subject/38902954/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:《不可逾越》
 DTSTART;VALUE=DATE:20270417
-DTSTAMP:20261216T170347Z
-DESCRIPTION:无简介\n豆瓣链接：https://movie.douban.com/subject/368
- 29082/
+DTSTAMP:20261220T170436Z
+DESCRIPTION:税务干部李威（黄景瑜饰）配合警方捣毁虚开
+ 发票窝点，在追捕行动中，霍氏集团创始人霍兆龙（姜
+ 武饰）之子霍成因车祸意外身亡。丧子的霍兆龙迁怒于
+ 李威，誓要他以命抵命，令心腹许智杰（韩庚饰）不惜
+ 代价摆平此事。重重阻碍之下，李威毫不退缩，死咬线
+ 索深挖到底，撕开霍氏集团的伪装——看似繁忙的生产
+ 线背后，竟隐藏着错综复杂的利益链条。而霍氏集团背
+ 后的神秘关系大网，才刚刚露出轮廓……\n豆瓣链接：htt
+ ps://movie.douban.com/subject/36829082/
 END:VEVENT
 END:VCALENDAR
